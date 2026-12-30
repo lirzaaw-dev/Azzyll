@@ -1,30 +1,54 @@
 # Azzyll
 Tentang diriku
 
-# 👋 Hey, I'm azzyll!
 
-### 🚀 Student | AI Enthusiast | Game Developer
+# 👋 Hey, I'm Azzyll!
 
-Welcome to my personal GitHub!
+### 🚀 Student • AI Enthusiast • Game Developer
 
-## 🌟 About Me
-- 🤖 Exploring Artificial Intelligence
-- 🎮 Building games and interactive experiences
-- 💻 Learning Web & Android Development
-- 🔭 Always experimenting with new technology
-- 📚 i student in sdn bantarsari 03
-- i love english class
+🌐 [Visit My Portfolio](https://azzyll.my.id)
 
-## 🛠️ My Projects
-- **IRIS** — AI-powered camera assistant
-- **HarvestStrike** — Action game project
-- **Hand Control** — Gesture-based virtual interaction
+---
 
-## 💡 My Mission
-Turning imagination into real technology.
+## 🧑‍💻 About Me
+
+- 🤖 Passionate about Artificial Intelligence
+- 🎮 Building my own games
+- 🌐 Exploring Web Development
+- 📱 Developing Android applications
+- 💡 Turning imagination into technology
+
+---
+
+## 🔥 Featured Projects
+
+| Project | Description |
+|---|---|
+| IRIS | AI Camera Assistant |
+| HarvestStrike | 3D Action Game |
+| Hand Control | Gesture-Based Interaction |
+| Personal Portfolio | azzyll.my.id |
+
+---
+
+## 🛠️ Currently Exploring
+
+- Artificial Intelligence
+- Web Development
+- Android Development
+- Game Development
+- Computer Vision
+
+---
 
 ## 🌐 Connect With Me
+
+- Portfolio: https://azzyll.my.id
 - GitHub: https://github.com/lirzaaw-dev
 
 ---
+
+### ⚡ Building the future, one project at a time.
+
 ⭐ Thanks for visiting my profile!
+kk
