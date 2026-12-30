@@ -17,7 +17,7 @@ Tentang diriku
 - 🌐 Exploring Web Development
 - 📱 Developing Android applications
 - 💡 Turning imagination into technology
-
+- 📚 i student in sdn bantarsari 03
 ---
 
 ## 🔥 Featured Projects
